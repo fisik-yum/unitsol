@@ -8,7 +8,7 @@ use fraction::{Fraction, ToPrimitive};
 pub type Matrai = u64;
 type Edam = fraction::Fraction;
 
-#[derive(PartialEq, Eq, Debug)]
+#[derive(PartialEq, Eq, Debug, Clone, Copy)]
 pub struct Aksara {
     whole: u64,
     position: Edam,
@@ -71,7 +71,7 @@ impl Display for Aksara {
     }
 }
 
-#[derive(PartialEq, Eq, Debug)]
+#[derive(PartialEq, Eq, Debug, Clone, Copy)]
 pub struct Talam {
     count: u64,
 }
@@ -82,7 +82,7 @@ impl Talam {
     }
 }
 
-#[derive(PartialEq, Eq, Debug)]
+#[derive(PartialEq, Eq, Debug, Clone, Copy)]
 pub struct Avartana {
     whole: u64,
     position: Aksara,
